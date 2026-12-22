@@ -1,0 +1,17 @@
+{
+  "name": "us-election-1876-detective",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Election of 1876: History Detective. U.S. History game (TEKS 8.9C, 8.29B, 8.29D, 8.29E).",
+  "scripts": {
+    "postinstall": "npm install --prefix server --no-fund --no-audit && npm install --prefix client --no-fund --no-audit",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "test": "npm test --prefix server",
+    "build": "npm run build --prefix client",
+    "start": "node server/src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
